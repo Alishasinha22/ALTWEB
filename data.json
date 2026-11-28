@@ -7,7 +7,13 @@
       "description": "Aggregates over 250,000 free online courses from leading universities and organizations, providing access to certifications and learning resources.",
       "category": "A",
       "categoryName": "Education",
-      "tags": ["Education", "Online Courses", "Certifications", "Universities", "Learning Aggregator"],
+      "tags": [
+        "Education",
+        "Online Courses",
+        "Certifications",
+        "Universities",
+        "Learning Aggregator"
+      ],
       "icon": "🎓",
       "featured": true
     },
@@ -18,7 +24,12 @@
       "description": "Provides free diploma and certificate courses across multiple fields. Users can enroll in courses, complete assessments, and earn certifications.",
       "category": "A",
       "categoryName": "Education",
-      "tags": ["Education", "Free Courses", "Certifications", "Skill Development"],
+      "tags": [
+        "Education",
+        "Free Courses",
+        "Certifications",
+        "Skill Development"
+      ],
       "icon": "📚",
       "featured": true
     },
@@ -29,7 +40,13 @@
       "description": "Provides professional training, certification programs, workshops, and networking events led by industry experts in technology and design.",
       "category": "A",
       "categoryName": "Education",
-      "tags": ["Professional Training", "Tech Education", "Design", "Certifications", "Workshops"],
+      "tags": [
+        "Professional Training",
+        "Tech Education",
+        "Design",
+        "Certifications",
+        "Workshops"
+      ],
       "icon": "💼",
       "featured": false
     },
@@ -40,7 +57,12 @@
       "description": "Offers free virtual job simulations created by top companies, helping students and job seekers gain practical experience and certifications.",
       "category": "A",
       "categoryName": "Education",
-      "tags": ["Career Prep", "Virtual Internships", "Job Simulations", "Students"],
+      "tags": [
+        "Career Prep",
+        "Virtual Internships",
+        "Job Simulations",
+        "Students"
+      ],
       "icon": "🚀",
       "featured": true
     },
@@ -51,7 +73,12 @@
       "description": "Provides paid internships in open-source projects for individuals from underrepresented backgrounds in the technology industry.",
       "category": "A",
       "categoryName": "Education",
-      "tags": ["Internships", "Open Source", "Diversity", "Technology Careers"],
+      "tags": [
+        "Internships",
+        "Open Source",
+        "Diversity",
+        "Technology Careers"
+      ],
       "icon": "🤝",
       "featured": false
     },
@@ -62,7 +89,12 @@
       "description": "A startup-focused job platform (formerly AngelList Talent) that connects candidates with early-stage companies and startups worldwide.",
       "category": "B",
       "categoryName": "Jobs",
-      "tags": ["Jobs", "Startups", "Hiring", "Tech Careers"],
+      "tags": [
+        "Jobs",
+        "Startups",
+        "Hiring",
+        "Tech Careers"
+      ],
       "icon": "🔍",
       "featured": true
     },
@@ -73,7 +105,12 @@
       "description": "A job application platform that simplifies job discovery, enables one-click applications, and helps candidates track and organize job searches.",
       "category": "B",
       "categoryName": "Jobs",
-      "tags": ["Job Search", "Applications", "Productivity", "Career Tools"],
+      "tags": [
+        "Job Search",
+        "Applications",
+        "Productivity",
+        "Career Tools"
+      ],
       "icon": "⚡",
       "featured": false
     },
@@ -84,7 +121,12 @@
       "description": "An AI-powered resume builder that helps users create ATS-friendly resumes and manage job applications efficiently.",
       "category": "B",
       "categoryName": "Jobs",
-      "tags": ["Resume Builder", "ATS", "Job Applications", "AI Tools"],
+      "tags": [
+        "Resume Builder",
+        "ATS",
+        "Job Applications",
+        "AI Tools"
+      ],
       "icon": "📄",
       "featured": true
     },
@@ -95,7 +137,12 @@
       "description": "Analyzes resumes against job descriptions to generate an ATS compatibility score and provides recommendations to improve resume performance.",
       "category": "B",
       "categoryName": "Jobs",
-      "tags": ["Resume Optimization", "ATS", "Career Tools", "Job Search"],
+      "tags": [
+        "Resume Optimization",
+        "ATS",
+        "Career Tools",
+        "Job Search"
+      ],
       "icon": "📊",
       "featured": false
     },
@@ -106,7 +153,11 @@
       "description": "A browser extension that compares resumes with job descriptions and highlights missing keywords to improve job application success rates.",
       "category": "B",
       "categoryName": "Jobs",
-      "tags": ["Resume Analysis", "Browser Extension", "ATS Optimization"],
+      "tags": [
+        "Resume Analysis",
+        "Browser Extension",
+        "ATS Optimization"
+      ],
       "icon": "🔧",
       "featured": false
     },
@@ -117,7 +168,12 @@
       "description": "Analyzes the impact of automation and AI on different career paths and suggests skills and strategies to stay relevant in the evolving job market.",
       "category": "B",
       "categoryName": "Jobs",
-      "tags": ["Career Planning", "AI Impact", "Future Skills", "Job Trends"],
+      "tags": [
+        "Career Planning",
+        "AI Impact",
+        "Future Skills",
+        "Job Trends"
+      ],
       "icon": "🤖",
       "featured": true
     },
@@ -128,7 +184,13 @@
       "description": "A freemium design platform that enables users to create graphics, presentations, resumes, portfolios, and marketing materials using prebuilt templates.",
       "category": "C",
       "categoryName": "Productivity",
-      "tags": ["Design", "Presentations", "Marketing", "Templates", "Visual Content"],
+      "tags": [
+        "Design",
+        "Presentations",
+        "Marketing",
+        "Templates",
+        "Visual Content"
+      ],
       "icon": "🎨",
       "featured": true
     },
@@ -139,7 +201,12 @@
       "description": "An AI-powered drawing tool that recognizes rough sketches and suggests clean illustrations. Useful for logo creation, tattoos, graphic design.",
       "category": "C",
       "categoryName": "Productivity",
-      "tags": ["AI Drawing", "Illustration", "Design Tools", "Creativity"],
+      "tags": [
+        "AI Drawing",
+        "Illustration",
+        "Design Tools",
+        "Creativity"
+      ],
       "icon": "✏️",
       "featured": false
     },
@@ -150,7 +217,11 @@
       "description": "An online PDF editing platform that allows users to edit, compress, merge, and convert PDF files while preserving original formatting and fonts.",
       "category": "C",
       "categoryName": "Productivity",
-      "tags": ["PDF Tools", "Document Editing", "Productivity"],
+      "tags": [
+        "PDF Tools",
+        "Document Editing",
+        "Productivity"
+      ],
       "icon": "📑",
       "featured": false
     },
@@ -161,7 +232,12 @@
       "description": "A comprehensive directory of free software, online tools, and resources categorized by profession and use case, helping improve productivity.",
       "category": "C",
       "categoryName": "Productivity",
-      "tags": ["Free Tools", "Productivity", "Resource Directory", "Software"],
+      "tags": [
+        "Free Tools",
+        "Productivity",
+        "Resource Directory",
+        "Software"
+      ],
       "icon": "🧰",
       "featured": true
     },
@@ -172,7 +248,12 @@
       "description": "An AI tool collection offering utilities such as content generation, research assistance, and creative writing tools for students and professionals.",
       "category": "C",
       "categoryName": "Productivity",
-      "tags": ["AI Tools", "Writing", "Research", "Productivity"],
+      "tags": [
+        "AI Tools",
+        "Writing",
+        "Research",
+        "Productivity"
+      ],
       "icon": "🧠",
       "featured": false
     },
@@ -183,7 +264,11 @@
       "description": "An interactive typing practice platform featuring games and lessons designed to improve typing speed and accuracy for all skill levels.",
       "category": "C",
       "categoryName": "Productivity",
-      "tags": ["Typing Practice", "Skill Building", "Education Tools"],
+      "tags": [
+        "Typing Practice",
+        "Skill Building",
+        "Education Tools"
+      ],
       "icon": "⌨️",
       "featured": false
     },
@@ -194,7 +279,12 @@
       "description": "A curated collection of over 5,000 documentaries from around the world, covering science, history, politics, and culture. No registration required.",
       "category": "D",
       "categoryName": "Knowledge",
-      "tags": ["Documentaries", "Education", "Science", "History"],
+      "tags": [
+        "Documentaries",
+        "Education",
+        "Science",
+        "History"
+      ],
       "icon": "📺",
       "featured": true
     },
@@ -205,7 +295,11 @@
       "description": "A documentary streaming platform offering content across various categories such as science, history, technology, and social issues.",
       "category": "D",
       "categoryName": "Knowledge",
-      "tags": ["Documentary Streaming", "Educational Media", "Non-Fiction"],
+      "tags": [
+        "Documentary Streaming",
+        "Educational Media",
+        "Non-Fiction"
+      ],
       "icon": "🎬",
       "featured": false
     },
@@ -216,7 +310,12 @@
       "description": "An online library offering books in PDF and EPUB formats across multiple genres, including fiction, non-fiction, and academic titles.",
       "category": "D",
       "categoryName": "Knowledge",
-      "tags": ["Books", "PDFs", "Digital Library", "Reading"],
+      "tags": [
+        "Books",
+        "PDFs",
+        "Digital Library",
+        "Reading"
+      ],
       "icon": "📚",
       "featured": true
     },
@@ -227,7 +326,11 @@
       "description": "A library of viral video hooks designed for social media creators. Provides examples, inspiration, and downloadable hooks to improve engagement.",
       "category": "E",
       "categoryName": "Content Creation",
-      "tags": ["Social Media", "Content Creation", "Video Marketing"],
+      "tags": [
+        "Social Media",
+        "Content Creation",
+        "Video Marketing"
+      ],
       "icon": "🎣",
       "featured": false
     },
@@ -238,7 +341,11 @@
       "description": "A collection of entertainment and experimental tools, including games, generators, creative writing tools, and interactive experiences powered by AI.",
       "category": "E",
       "categoryName": "Content Creation",
-      "tags": ["AI Experiments", "Creativity", "Entertainment Tools"],
+      "tags": [
+        "AI Experiments",
+        "Creativity",
+        "Entertainment Tools"
+      ],
       "icon": "😄",
       "featured": true
     },
@@ -249,7 +356,11 @@
       "description": "A media discovery platform that helps users find where movies, TV shows, anime, and live TV are available across multiple external websites.",
       "category": "F",
       "categoryName": "Streaming",
-      "tags": ["Media Discovery", "Streaming Guide", "TV & Movies"],
+      "tags": [
+        "Media Discovery",
+        "Streaming Guide",
+        "TV & Movies"
+      ],
       "icon": "🗺️",
       "featured": false
     },
@@ -260,7 +371,11 @@
       "description": "A platform that allows users to explore movies and TV series from multiple streaming services. Includes a watch-party feature to stream with friends.",
       "category": "F",
       "categoryName": "Streaming",
-      "tags": ["Streaming Aggregator", "Watch Party", "Movies & TV"],
+      "tags": [
+        "Streaming Aggregator",
+        "Watch Party",
+        "Movies & TV"
+      ],
       "icon": "🎥",
       "featured": true
     },
@@ -271,7 +386,12 @@
       "description": "A content discovery platform featuring movies, TV shows, and sports channels across various genres in HD quality.",
       "category": "F",
       "categoryName": "Streaming",
-      "tags": ["Movies", "TV Shows", "Sports", "Streaming"],
+      "tags": [
+        "Movies",
+        "TV Shows",
+        "Sports",
+        "Streaming"
+      ],
       "icon": "🍿",
       "featured": false
     },
@@ -282,7 +402,11 @@
       "description": "Browse and explore a wide range of TV shows and movies organized by genre and popularity, with a simple and user-friendly interface.",
       "category": "F",
       "categoryName": "Streaming",
-      "tags": ["Movies", "TV Shows", "Media Browsing"],
+      "tags": [
+        "Movies",
+        "TV Shows",
+        "Media Browsing"
+      ],
       "icon": "📽️",
       "featured": false
     },
@@ -293,7 +417,11 @@
       "description": "A media browsing platform featuring movies, animated films, and TV shows with multiple streaming servers and quality options.",
       "category": "F",
       "categoryName": "Streaming",
-      "tags": ["Movies", "Animation", "Streaming Platforms"],
+      "tags": [
+        "Movies",
+        "Animation",
+        "Streaming Platforms"
+      ],
       "icon": "🎞️",
       "featured": false
     },
@@ -304,7 +432,11 @@
       "description": "A global streaming platform offering Asian TV shows and movies. Includes community-driven subtitle contributions and free/premium content.",
       "category": "G",
       "categoryName": "Regional",
-      "tags": ["Asian Entertainment", "Subtitled Content", "Streaming"],
+      "tags": [
+        "Asian Entertainment",
+        "Subtitled Content",
+        "Streaming"
+      ],
       "icon": "🇯🇵",
       "featured": true
     },
@@ -315,7 +447,11 @@
       "description": "Offers access to Korean, Chinese, Japanese, and other Asian dramas. Users can browse series by country and watch episodes without registration.",
       "category": "G",
       "categoryName": "Regional",
-      "tags": ["Asian Dramas", "TV Series", "International Content"],
+      "tags": [
+        "Asian Dramas",
+        "TV Series",
+        "International Content"
+      ],
       "icon": "📺",
       "featured": false
     },
@@ -326,7 +462,11 @@
       "description": "Browse and explore a wide range of Asian dramas and movies, including Korean, Chinese, and Japanese content.",
       "category": "G",
       "categoryName": "Regional",
-      "tags": ["Asian Movies", "Dramas", "Entertainment"],
+      "tags": [
+        "Asian Movies",
+        "Dramas",
+        "Entertainment"
+      ],
       "icon": "💋",
       "featured": false
     },
@@ -337,7 +477,11 @@
       "description": "Browse and watch international movies, serials, and dramas by selecting your country. The platform provides subtitle-supported content.",
       "category": "G",
       "categoryName": "Regional",
-      "tags": ["International Cinema", "Subtitles", "Global Content"],
+      "tags": [
+        "International Cinema",
+        "Subtitles",
+        "Global Content"
+      ],
       "icon": "🌍",
       "featured": true
     },
@@ -348,7 +492,11 @@
       "description": "Watch television shows from the 1950s to early 2000s, including cartoons, movies, comedy shows, sports, and news channels. Nostalgic experience.",
       "category": "H",
       "categoryName": "Leisure",
-      "tags": ["Retro TV", "Nostalgia", "Classic Shows"],
+      "tags": [
+        "Retro TV",
+        "Nostalgia",
+        "Classic Shows"
+      ],
       "icon": "📡",
       "featured": true
     },
@@ -359,7 +507,11 @@
       "description": "Virtually explore cities around the world while listening to local radio stations. Simulate driving through streets and experience different cultures.",
       "category": "H",
       "categoryName": "Leisure",
-      "tags": ["Virtual Travel", "Ambient Experience", "Culture"],
+      "tags": [
+        "Virtual Travel",
+        "Ambient Experience",
+        "Culture"
+      ],
       "icon": "🚗",
       "featured": false
     },
@@ -370,9 +522,30 @@
       "description": "A multiplayer gaming platform that turns smartphones into game controllers, allowing users to play games together on a shared screen without login.",
       "category": "H",
       "categoryName": "Leisure",
-      "tags": ["Multiplayer Games", "Party Games", "Mobile Gaming"],
+      "tags": [
+        "Multiplayer Games",
+        "Party Games",
+        "Mobile Gaming"
+      ],
       "icon": "🎮",
       "featured": true
+    },
+    {
+      "id": 35,
+      "name": "StagePeek",
+      "url": "https://stagepeek.live/",
+      "description": "Interactive 3D and 2D concert venue seat view simulator across 201 arenas, stadiums, and theaters, letting fans preview stage sightlines for free without creating a ticketing account.",
+      "category": "H",
+      "categoryName": "Leisure",
+      "tags": [
+        "Concerts",
+        "3D Venues",
+        "Seat View",
+        "Music",
+        "Entertainment"
+      ],
+      "icon": "🎤",
+      "featured": false
     }
   ]
 }
